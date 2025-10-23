@@ -1,0 +1,22 @@
+{
+    "bot_token": "BOT_TOKEN",
+    "channels": [
+        {
+            "source_url": "https://t.me/s/xauusdsignal98",
+            "dest_channels": ["@djjdjfjdjfhf"],
+            "is_active": true,
+            "word_replacements": [],
+            "blacklist": [],
+            "whitelist": []
+        },
+        {
+            "source_url": "https://t.me/s/anotherchannel",  // URL کانال دوم را جایگزین کنید
+            "dest_channels": ["@djjdjfjdjfhf"],
+            "is_active": true,
+            "word_replacements": [],
+            "blacklist": [],
+            "whitelist": []
+        }
+    ],
+    "admin_ids": []
+}
